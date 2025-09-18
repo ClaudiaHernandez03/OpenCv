@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detección de Movimientos Faciales</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script async src="https://docs.opencv.org/4.x/opencv.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">OpenCV WebApp</a>
+    </div>
+  </nav>
+
+  <!-- Contenido -->
+  <div class="container mt-4 text-center">
+    <h2>Monitoreo de ojos, cejas y boca</h2>
+    <video id="videoInput" width="640" height="480" autoplay></video>
+    <canvas id="canvasOutput" width="640" height="480"></canvas>
+    <div class="mt-3">
+      <p><strong>Movimientos detectados:</strong></p>
+      <p>Ojos: <span id="countEyes">0</span></p>
+      <p>Cejas: <span id="countBrows">0</span></p>
+      <p>Boca: <span id="countMouth">0</span></p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center p-3 mt-4">
+    <p>Desarrollado por: Claudia Hernandez | Ingeniería en Sistemas</p>
+  </footer>
+
+  <script src="js/detector.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
